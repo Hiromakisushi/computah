@@ -1,0 +1,28 @@
+{
+  "profiles": {
+    "mi-huellas": {
+      "name": "Huellas Barcelona",
+      "province": "Barcelona",
+      "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
+      "status": "error",
+      "url": null,
+      "last_check": "2026-12-15T02:30:08+00:00",
+      "logs": [
+        "[02:28:39] Testing direct HTTPS access with requests: https://icp.administracionelectronica.gob.es/icpplustieb/citar",
+        "[02:28:54] HTTP probe failed (ConnectTimeout): ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='icp.administracionelectronica.gob.es', port=443): Max retries exceeded with url: /icpplustieb/citar (Caused by ConnectTimeoutError(<HTTPSConnection(host='icp.administracionelectronica.gob.es', port=443) at 0x747cc0f8dc10>, 'Connection to icp.administracionelectronica.gob.es timed out. (connect timeout=15)'))\"))",
+        "[02:29:01] Opening ICPPLUS appointment page: https://icp.administracionelectronica.gob.es/icpplustieb/citar",
+        "[02:29:36] Page-load timeout; checking whether the province form is present...",
+        "[02:29:36] Landing URL: data:,",
+        "[02:29:36] Landing page title: ",
+        "[02:29:43] Selecting province 'Barcelona'...",
+        "[02:30:08] Province selection failed (TimeoutException): TimeoutException()",
+        "[02:30:08] Current URL: data:,",
+        "[02:30:08] Page title: ",
+        "[02:30:08] Page text preview: ''",
+        "[02:30:08] Saved diagnostic screenshot: province-error.png",
+        "[02:30:08] Browser/WebDriver error (TimeoutException): Message: \nStacktrace:\n#0 0x5a4a234d008a <unknown>\n#1 0x5a4a22cc3935 <unknown>\n#2 0x5a4a22d04dd1 <unknown>\n#3 0x5a4a22d04fc1 <unknown>\n#4 0x5a4a22d43464 <unknown>\n#5 0x5a4a22d41ae3 <unknown>\n#6 0x5a4a22d413f1 <unknown>\n#7 0x5a4a22cfbc27 <unknown>\n#8 0x5a4a22cfaf3e <unknown>\n#9 0x5a4a22cfba11 <unknown>\n#10 0x5a4a23491a3c <unknown>\n#11 0x5a4a2349027b <unknown>\n#12 0x5a4a2347af25 <unknown>\n#13 0x5a4a23490eaa <unknown>\n#14 0x5a4a234633e9 <unknown>\n#15 0x5a4a234b9758 <unknown>\n#16 0x5a4a234b98f5 <unknown>\n#17 0x5a4a234ce922 <unknown>\n#18 0x7c83246abdeb <unknown>\n#19 0x7c832473f4dc <unknown>\n"
+      ]
+    }
+  },
+  "last_run": "2026-12-15T02:30:11+00:00"
+}
