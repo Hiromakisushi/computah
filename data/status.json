@@ -6,23 +6,23 @@
       "procedure_name": "POLICÍA-TOMA DE HUELLAS (EXPEDICIÓN DE TARJETA) INICIAL, RENOVACIÓN, DUPLICADO Y LEY 14/2013",
       "status": "error",
       "url": null,
-      "last_check": "2026-12-23T17:35:53+00:00",
+      "last_check": "2026-12-23T18:24:07+00:00",
       "logs": [
-        "[17:34:29] Testing direct HTTPS access with requests: https://icp.administracionelectronica.gob.es/icpplustieb/citar",
-        "[17:34:44] HTTP probe failed (ConnectTimeout): ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='icp.administracionelectronica.gob.es', port=443): Max retries exceeded with url: /icpplustieb/citar (Caused by ConnectTimeoutError(<HTTPSConnection(host='icp.administracionelectronica.gob.es', port=443) at 0x7fbb67a06690>, 'Connection to icp.administracionelectronica.gob.es timed out. (connect timeout=15)'))\"))",
-        "[17:34:45] Opening ICPPLUS appointment page: https://icp.administracionelectronica.gob.es/icpplustieb/citar",
-        "[17:35:20] Page-load timeout; checking whether the province form is present...",
-        "[17:35:20] Landing URL: data:,",
-        "[17:35:20] Landing page title: ",
-        "[17:35:27] Selecting province 'Barcelona'...",
-        "[17:35:53] Province selection failed (TimeoutException): TimeoutException()",
-        "[17:35:53] Current URL: data:,",
-        "[17:35:53] Page title: ",
-        "[17:35:53] Page text preview: ''",
-        "[17:35:53] Saved diagnostic screenshot: province-error.png",
-        "[17:35:53] Browser/WebDriver error (TimeoutException): Message: \nStacktrace:\n#0 0x559f2b894eaa <unknown>\n#1 0x559f2b0d8b15 <unknown>\n#2 0x559f2b11b141 <unknown>\n#3 0x559f2b11b341 <unknown>\n#4 0x559f2b158474 <unknown>\n#5 0x559f2b156ae3 <unknown>\n#6 0x559f2b1562f9 <unknown>\n#7 0x559f2b111ec7 <unknown>\n#8 0x559f2b1111df <unknown>\n#9 0x559f2b111cb1 <unknown>\n#10 0x559f2b84f47c <unknown>\n#11 0x559f2b8575fb <unknown>\n#12 0x559f2b840968 <unknown>\n#13 0x559f2b85822e <unknown>\n#14 0x559f2b8288e9 <unknown>\n#15 0x559f2b87f758 <unknown>\n#16 0x559f2b87f8f9 <unknown>\n#17 0x559f2b89353e <unknown>\n#18 0x7f22e2cabf2b <unknown>\n#19 0x7f22e2d3f65c <unknown>\n"
+        "[18:22:37] Testing direct HTTPS access with requests: https://icp.administracionelectronica.gob.es/icpplustieb/citar",
+        "[18:22:52] HTTP probe failed (ConnectTimeout): ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host='icp.administracionelectronica.gob.es', port=443): Max retries exceeded with url: /icpplustieb/citar (Caused by ConnectTimeoutError(<HTTPSConnection(host='icp.administracionelectronica.gob.es', port=443) at 0x7fae81b1a2d0>, 'Connection to icp.administracionelectronica.gob.es timed out. (connect timeout=15)'))\"))",
+        "[18:22:59] Opening ICPPLUS appointment page: https://icp.administracionelectronica.gob.es/icpplustieb/citar",
+        "[18:23:34] Page-load timeout; checking whether the province form is present...",
+        "[18:23:34] Landing URL: data:,",
+        "[18:23:34] Landing page title: ",
+        "[18:23:41] Selecting province 'Barcelona'...",
+        "[18:24:06] Province selection failed (TimeoutException): TimeoutException()",
+        "[18:24:06] Current URL: data:,",
+        "[18:24:06] Page title: ",
+        "[18:24:06] Page text preview: ''",
+        "[18:24:07] Saved diagnostic screenshot: province-error.png",
+        "[18:24:07] Browser/WebDriver error (TimeoutException): Message: \nStacktrace:\n#0 0x55db05af6eaa <unknown>\n#1 0x55db0533ab15 <unknown>\n#2 0x55db0537d141 <unknown>\n#3 0x55db0537d341 <unknown>\n#4 0x55db053ba474 <unknown>\n#5 0x55db053b8ae3 <unknown>\n#6 0x55db053b82f9 <unknown>\n#7 0x55db05373ec7 <unknown>\n#8 0x55db053731df <unknown>\n#9 0x55db05373cb1 <unknown>\n#10 0x55db05ab147c <unknown>\n#11 0x55db05ab95fb <unknown>\n#12 0x55db05aa2968 <unknown>\n#13 0x55db05aba22e <unknown>\n#14 0x55db05a8a8e9 <unknown>\n#15 0x55db05ae1758 <unknown>\n#16 0x55db05ae18f9 <unknown>\n#17 0x55db05af553e <unknown>\n#18 0x7f769d4abf2b <unknown>\n#19 0x7f769d53f65c <unknown>\n"
       ]
     }
   },
-  "last_run": "2026-12-23T17:35:55+00:00"
+  "last_run": "2026-12-23T18:24:09+00:00"
 }
